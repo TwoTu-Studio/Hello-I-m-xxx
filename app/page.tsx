@@ -1,53 +1,75 @@
 const projects = [
   {
     index: "01",
-    name: "智能健康管理与居家安全监测系统",
-    role: "后端开发 · IoT 模块负责人",
-    period: "2025.10 — 至今",
+    context: "字节跳动 · 财经业务",
+    name: "财经统一 OCR 采集与识别平台",
+    role: "后端开发 · 模型调度与评测",
+    period: "2026.09 — 至今",
     description:
-      "参与健康服务聚合与 IoT 安全监测建设：接入多家健康服务供应商并屏蔽接口差异，完善远程问诊呼叫链路日志与转呼兜底逻辑，搭建健康数据底座，并负责智能手环、跌倒检测等设备接入与紧急呼救联动。",
-    highlight: "远程问诊呼叫成功率 75% → 98%",
-    tags: ["Go", "MySQL", "Elasticsearch", "WebSocket", "IoT", "大模型"],
-    gradient: "from-emerald-400/20 via-teal-500/10 to-transparent",
+      "负责证件采集、识别与校验服务，支持按业务场景切换模型，评测识别质量和响应速度。",
+    highlight: "新场景接入周期从约 3 周缩短至 1 周",
+    tags: ["Go", "MySQL", "Redis", "多模态大模型", "开源 OCR", "A/B 实验"],
+    gradient: "from-amber-400/20 via-orange-500/10 to-transparent",
   },
   {
     index: "02",
-    name: "轻量化运营交易履约系统",
-    role: "后端开发 · 核心交易链路",
-    period: "2025.12 — 至今",
+    context: "百度 · 社区养老",
+    name: "多商户交易与支付履约系统",
+    role: "后端开发 · 交易与结算",
+    period: "2025.07 — 2026.06",
     description:
-      "负责小度端完整购物链路与多商户支付结算改造，参与 trade-service 统一交易模块设计，将 Web、小度、子女、居民四端重复的交易逻辑收敛到统一服务，并通过 Hook 扩展机制适配多类目与新旧运营模式。",
-    highlight: "四端交易逻辑收敛为统一服务",
-    tags: ["Go", "MySQL", "Redis", "微信支付收付通", "AI Agent"],
+      "参与统一交易服务设计，开发小度语音购物 Agent，改造组合支付与多商户结算流程。",
+    highlight: "四端共用一套核心交易流程",
+    tags: ["Go", "MySQL", "Redis", "微信支付收付通", "达达配送", "AI Agent"],
     gradient: "from-violet-400/20 via-fuchsia-500/10 to-transparent",
   },
   {
     index: "03",
-    name: "老人端娱乐内容与互动服务建设",
-    role: "后端开发",
+    context: "百度 · 居家养老",
+    name: "智能健康管理与居家安全监测系统",
+    role: "后端开发 · IoT 模块主要负责人",
+    period: "2025.09 — 2026.07",
+    description:
+      "负责健康管理 Agent 的服务编排，接入智能手环和跌倒检测设备，支持异常告警、子女通知与紧急呼救。",
+    highlight: "远程问诊呼叫成功率从约 75% 升至 98%",
+    tags: ["Go", "MySQL", "Redis", "Elasticsearch", "WebSocket", "AI Agent", "OCR", "IoT"],
+    gradient: "from-emerald-400/20 via-teal-500/10 to-transparent",
+  },
+  {
+    index: "04",
+    context: "百度 · 小度智能音箱",
+    name: "小度端智能内容与实时激励系统",
+    role: "后端开发 · 内容与互动",
     period: "2025.08 — 2025.12",
     description:
-      "参与内容互动与实时激励系统建设：基于大模型与 MCP 实现内容自动化供给，负责社交广场与积分任务模块升级，并通过 WebSocket 将直播奖励从离线结算改造为实时激励模式。",
+      "重构积分任务模块，开发内容推荐功能，参与直播奖励系统改造，支持按观看时长实时发放奖励。",
     highlight: "终端活跃率提升约 20%",
-    tags: ["Go", "Redis", "WebSocket", "大模型 / MCP"],
+    tags: ["Go", "MySQL", "Redis", "WebSocket", "大模型", "MCP", "定时任务"],
     gradient: "from-sky-400/20 via-blue-500/10 to-transparent",
   },
 ];
 
 const experiences = [
   {
-    company: "百度",
-    title: "后端开发工程师",
-    period: "2025.07 — 至今",
+    company: "字节跳动",
+    title: "后端开发工程师 · 北京",
+    period: "2026.07 — 至今",
     achievement:
-      "负责养老业务核心系统后端研发，覆盖智能运营、交易履约、健康管理与 AI Agent 应用建设",
+      "负责支付用户平台与财经统一 OCR 平台的后端研发，将多模态大模型用于身份核验，保障数据质量与系统稳定性。",
+  },
+  {
+    company: "百度",
+    title: "后端开发工程师 · 北京",
+    period: "2025.07 — 2026.07",
+    achievement:
+      "参与智慧养老系统建设，负责交易履约、语音购物与健康管理 Agent 开发，担任组内 IoT 模块主要负责人。",
   },
   {
     company: "字节跳动",
     title: "测试开发工程师（实习）",
     period: "2024.06 — 2024.10",
     achievement:
-      "参与抖音电商内容治理平台质量保障，基于接口日志与队列数据建设自动化测试能力",
+      "参与抖音电商内容治理平台质量保障，基于接口日志与队列数据建设自动化测试能力。",
   },
 ];
 
@@ -138,19 +160,19 @@ export default function Home() {
                 </span>
                 <div className="absolute inset-0 flex items-center justify-center">
                   <span className="text-lg font-medium text-zinc-300/60">
-                    项目视觉 · 第二阶段接入
+                    {project.context}
                   </span>
                 </div>
               </div>
               <div>
                 <p className="text-sm text-acid">{project.role}</p>
-                <h3 className="mt-3 text-3xl font-bold tracking-tight">
+                <h3 className="mt-3 text-3xl font-bold tracking-tight text-balance">
                   {project.name}
                 </h3>
                 <p className="mt-5 leading-relaxed text-zinc-400">
                   {project.description}
                 </p>
-                <p className="mt-6 text-2xl font-bold tracking-tight text-zinc-100">
+                <p className="mt-6 text-2xl font-bold tracking-tight text-balance text-zinc-100">
                   {project.highlight}
                 </p>
                 <div className="mt-6 flex flex-wrap gap-2">
@@ -194,7 +216,7 @@ export default function Home() {
         <div className="mt-16">
           {experiences.map((exp) => (
             <div
-              key={exp.company}
+              key={`${exp.company}-${exp.period}`}
               className="grid gap-4 border-t border-zinc-900 py-10 sm:grid-cols-[160px_1fr_1fr] sm:items-baseline"
             >
               <span className="text-sm text-zinc-500">{exp.period}</span>
